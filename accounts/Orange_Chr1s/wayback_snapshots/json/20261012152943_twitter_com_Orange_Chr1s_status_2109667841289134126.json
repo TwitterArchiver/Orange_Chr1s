@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545782617240653825",
+    "conversation_id": "2109647723746279690",
+    "created_at": "2026-10-12T15:29:43.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:29:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109667841289134126"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061934893295419392",
+          "start": 0,
+          "username": "changhangon3413"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109667841289134126",
+    "in_reply_to_user_id": "2061934893295419392",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109647723746279690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@changhangon3413 好好好，文案用这了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2109647716892708864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUb5a86akAAofeS.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545782617240653825",
+        "conversation_id": "2109647723746279690",
+        "created_at": "2026-10-12T15:29:43.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:29:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109667841289134126"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061934893295419392",
+              "start": 0,
+              "username": "changhangon3413"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109667841289134126",
+        "in_reply_to_user_id": "2061934893295419392",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109647723746279690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@changhangon3413 好好好，文案用这了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109647716892708864"
+          ]
+        },
+        "author_id": "2061934893295419392",
+        "conversation_id": "2109647723746279690",
+        "created_at": "2026-10-12T14:09:47.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:09:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109647723746279690"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/smWcBeBsgo",
+              "end": 105,
+              "expanded_url": "https://x.com/changhangon3413/status/2109647723746279690/photo/1",
+              "media_key": "3_2109647716892708864",
+              "start": 82,
+              "url": "https://t.co/smWcBeBsgo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109647723746279690",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109647716892708864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 250,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实我觉得一些在推上碰到的朋友很有意思，我不希望离开推特之后我们就会泯然于众。我们当一辈子朋友，好不好。一休尼！\n我以我个人的名义起誓！\n在我死之前，你们不许死！ https://t.co/smWcBeBsgo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq \n老婆 @chu_00b2 =^▽^=",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              },
+              {
+                "end": 148,
+                "start": 139,
+                "username": "chu_00b2"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2109667841289134126",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193,
+          "following_count": 168,
+          "like_count": 11744,
+          "listed_count": 0,
+          "media_count": 397,
+          "tweet_count": 4325
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T22:17:08.000Z",
+        "description": "恒思无益，不如学也。\n你每天都会忘记上千件事，为何不把这件事也忘了                \n                       提问箱↓↓↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hygcnhsd",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hygcnhsd",
+                "start": 0,
+                "url": "https://t.co/PNPpKQuuoy"
+              }
+            ]
+          }
+        },
+        "id": "2061934893295419392",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2109651916909322563",
+        "name": "寒蝉",
+        "pinned_tweet_id": "2086033956005429492",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061934893295419392/1780673726",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061935605882470400/KGS7qQ3B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 572,
+          "following_count": 1266,
+          "like_count": 11658,
+          "listed_count": 0,
+          "media_count": 358,
+          "tweet_count": 2123
+        },
+        "url": "https://t.co/PNPpKQuuoy",
+        "username": "changhangon3413",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
