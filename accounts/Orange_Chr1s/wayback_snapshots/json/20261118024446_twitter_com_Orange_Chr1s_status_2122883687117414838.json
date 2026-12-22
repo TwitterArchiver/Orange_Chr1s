@@ -1,0 +1,176 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122883328324034560"
+      ]
+    },
+    "author_id": "1545782617240653825",
+    "conversation_id": "2122883687117414838",
+    "created_at": "2026-11-18T02:44:46.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T03:44:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122883687117414838"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3B0A4kIvVE",
+          "end": 140,
+          "expanded_url": "https://x.com/Orange_Chr1s/status/2122883687117414838/photo/1",
+          "media_key": "3_2122883328324034560",
+          "start": 117,
+          "url": "https://t.co/3B0A4kIvVE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122883687117414838",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122883328324034560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "去医院看心理科了\n换了个医生一样的结果\n医院没药开了 想让我住院\n唯一的区别就是这个医生推荐我去做MECT\n让她开我五年前试过的舍曲林和思诺思\n唉 每次去医院都是我说什么就开什么\n已经没有他们推荐要吃的药了😢\n甚至伏硫西汀还打错了😢 https://t.co/3B0A4kIvVE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 110,
+        "media_key": "3_2122883328324034560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXX_I7xaYAA7Ntn.png",
+        "width": 366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122883328324034560"
+          ]
+        },
+        "author_id": "1545782617240653825",
+        "conversation_id": "2122883687117414838",
+        "created_at": "2026-11-18T02:44:46.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:44:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122883687117414838"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3B0A4kIvVE",
+              "end": 140,
+              "expanded_url": "https://x.com/Orange_Chr1s/status/2122883687117414838/photo/1",
+              "media_key": "3_2122883328324034560",
+              "start": 117,
+              "url": "https://t.co/3B0A4kIvVE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122883687117414838",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122883328324034560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "去医院看心理科了\n换了个医生一样的结果\n医院没药开了 想让我住院\n唯一的区别就是这个医生推荐我去做MECT\n让她开我五年前试过的舍曲林和思诺思\n唉 每次去医院都是我说什么就开什么\n已经没有他们推荐要吃的药了😢\n甚至伏硫西汀还打错了😢 https://t.co/3B0A4kIvVE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2122883687117414838",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 169,
+          "like_count": 13851,
+          "listed_count": 0,
+          "media_count": 407,
+          "tweet_count": 4752
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

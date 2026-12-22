@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545782617240653825",
+    "conversation_id": "2121136859220951078",
+    "created_at": "2026-11-13T07:15:50.000Z",
+    "display_text_range": [
+      26,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:15:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121139961554776212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2102989355036065792",
+          "start": 0,
+          "username": "SepMiaoFour"
+        },
+        {
+          "end": 25,
+          "id": "2098711258996641792",
+          "start": 13,
+          "username": "NoxiusX0721"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121139961554776212",
+    "in_reply_to_user_id": "2102989355036065792",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121136859220951078",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SepMiaoFour @NoxiusX0721 😮"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2668,
+        "media_key": "3_2121136852136812544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_Kuo-a4AA7z51.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545782617240653825",
+        "conversation_id": "2121136859220951078",
+        "created_at": "2026-11-13T07:15:50.000Z",
+        "display_text_range": [
+          26,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121139961554776212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2102989355036065792",
+              "start": 0,
+              "username": "SepMiaoFour"
+            },
+            {
+              "end": 25,
+              "id": "2098711258996641792",
+              "start": 13,
+              "username": "NoxiusX0721"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121139961554776212",
+        "in_reply_to_user_id": "2102989355036065792",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121136859220951078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SepMiaoFour @NoxiusX0721 😮"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121136852136812544"
+          ]
+        },
+        "author_id": "2102989355036065792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121136859220951078",
+        "created_at": "2026-11-13T07:03:30.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:03:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121136859220951078"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2098711258996641792",
+              "start": 5,
+              "username": "NoxiusX0721"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZxW3b6g6LD",
+              "end": 41,
+              "expanded_url": "https://x.com/SepMiaoFour/status/2121136859220951078/photo/1",
+              "media_key": "3_2121136852136812544",
+              "start": 18,
+              "url": "https://t.co/ZxW3b6g6LD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121136859220951078",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121136852136812544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最佳搭档 @NoxiusX0721 https://t.co/ZxW3b6g6LD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2121139961554776212",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 168,
+          "like_count": 13492,
+          "listed_count": 0,
+          "media_count": 401,
+          "tweet_count": 4632
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T05:13:08.000Z",
+        "description": "「人生在世 一半烟火一半闲」\n可以叫我\"小九月\"or\"九猫\" | \nINFP & 心理委员 & 友跨🏳️‍⚧️ |\n科技 & 生活 & 音乐 | \n半个退坑二游Player ||\n提问喵👉https://t.co/kzlBZ9C0UM\n妹妹@Konizaza\n弟弟@Natosu\n\n听说猫有九条命？现在用到第四条啦！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 129,
+                "start": 120,
+                "username": "Konizaza"
+              },
+              {
+                "end": 139,
+                "start": 132,
+                "username": "Natosu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/sepcat",
+                "end": 117,
+                "expanded_url": "https://ngl.link/sepcat",
+                "start": 94,
+                "url": "https://t.co/kzlBZ9C0UM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/SepMiao",
+                "end": 23,
+                "expanded_url": "http://t.me/SepMiao",
+                "start": 0,
+                "url": "https://t.co/7A0hbqq8ty"
+              }
+            ]
+          }
+        },
+        "id": "2102989355036065792",
+        "is_identity_verified": false,
+        "location": "嘉兴 | 温州",
+        "most_recent_tweet_id": "2121138740437373024",
+        "name": "SepMiao🏳️‍⚧️",
+        "pinned_tweet_id": "2117761242702159946",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102989355036065792/1793719092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120838623717376000/AGoSuoyg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1524,
+          "following_count": 1497,
+          "like_count": 9383,
+          "listed_count": 1,
+          "media_count": 217,
+          "tweet_count": 2146
+        },
+        "url": "https://t.co/7A0hbqq8ty",
+        "username": "SepMiaoFour",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T09:54:11.000Z",
+        "description": "✨自分の目で世界を見る👀\n10后｜富士山に行きたいです｜数码 生活 二次元😋社恐 宅｜同类交友 互fo 心理委员｜叫我诺汐就好↓\n建议浏览置顶帖以获取我的食用方法❤️\n其他的就不知道写什么了喵~",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/NoxiusX0721",
+                "end": 23,
+                "expanded_url": "https://t.me/NoxiusX0721",
+                "start": 0,
+                "url": "https://t.co/uTXPU2grbn"
+              }
+            ]
+          }
+        },
+        "id": "2098711258996641792",
+        "is_identity_verified": false,
+        "location": "月球 Moom.",
+        "most_recent_tweet_id": "2121119957178314930",
+        "name": "Noxius&诺汐",
+        "pinned_tweet_id": "2119320943562518677",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098711258996641792/1793265270",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118774000050688000/vbTfxsSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58,
+          "following_count": 53,
+          "like_count": 1492,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 259
+        },
+        "url": "https://t.co/uTXPU2grbn",
+        "username": "NoxiusX0721",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

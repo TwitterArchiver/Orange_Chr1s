@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545782617240653825",
+    "conversation_id": "2122671706750009648",
+    "created_at": "2026-11-18T00:14:55.000Z",
+    "display_text_range": [
+      16,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:14:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122845973911417157"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1414259680612818951",
+          "start": 0,
+          "username": "RainEngine2021"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122845973911417157",
+    "in_reply_to_user_id": "1414259680612818951",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122671706750009648",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RainEngine2021 1000块活一个月是不是有点太奢侈了🥲\n我一个月都没一千块"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2122671696314593280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXU-qVGbcAANAyt.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545782617240653825",
+        "conversation_id": "2122671706750009648",
+        "created_at": "2026-11-18T00:14:55.000Z",
+        "display_text_range": [
+          16,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:14:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122845973911417157"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1414259680612818951",
+              "start": 0,
+              "username": "RainEngine2021"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122845973911417157",
+        "in_reply_to_user_id": "1414259680612818951",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122671706750009648",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RainEngine2021 1000块活一个月是不是有点太奢侈了🥲\n我一个月都没一千块"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122671696314593280"
+          ]
+        },
+        "author_id": "1414259680612818951",
+        "conversation_id": "2122671706750009648",
+        "created_at": "2026-11-17T12:42:26.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:42:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122671706750009648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EnTaAncrix",
+              "end": 36,
+              "expanded_url": "https://x.com/RainEngine2021/status/2122671706750009648/photo/1",
+              "media_key": "3_2122671696314593280",
+              "start": 13,
+              "url": "https://t.co/EnTaAncrix"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122671706750009648",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122671696314593280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 411,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "1000块钱如何活一个月 https://t.co/EnTaAncrix"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2122845973911417157",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 169,
+          "like_count": 13834,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 4742
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-11T16:26:11.000Z",
+        "description": "雨擎项目组联合创始人 | Android 开发者 | 资深折腾党 | 正在构建类原生开源系统SimpleOS | 专注 AOSP 深度调优与流畅体验 | 平时偶尔发发生活日常与搞机碎碎念",
+        "id": "1414259680612818951",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122845102595072332",
+        "name": "晴日向_Official",
+        "pinned_tweet_id": "2113554088315269504",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1414259680612818951/1792774610",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120545723376881664/kIQZ37cv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 988,
+          "following_count": 406,
+          "like_count": 9686,
+          "listed_count": 4,
+          "media_count": 460,
+          "tweet_count": 1710
+        },
+        "url": "",
+        "username": "RainEngine2021",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

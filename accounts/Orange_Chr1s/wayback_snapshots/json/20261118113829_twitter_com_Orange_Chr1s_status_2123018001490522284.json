@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545782617240653825",
+    "conversation_id": "2123014145650131413",
+    "created_at": "2026-11-18T11:38:29.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T12:38:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123018001490522284"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2098985919605035008",
+          "start": 0,
+          "username": "xiaoyuyu307fjy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123018001490522284",
+    "in_reply_to_user_id": "2098985919605035008",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123014145650131413",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyuyu307fjy 摸摸🫳"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545782617240653825",
+        "conversation_id": "2123014145650131413",
+        "created_at": "2026-11-18T11:38:29.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:38:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123018001490522284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2098985919605035008",
+              "start": 0,
+              "username": "xiaoyuyu307fjy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123018001490522284",
+        "in_reply_to_user_id": "2098985919605035008",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123014145650131413",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyuyu307fjy 摸摸🫳"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098985919605035008",
+        "conversation_id": "2123014145650131413",
+        "created_at": "2026-11-18T11:23:10.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:23:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123014145650131413"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123014145650131413",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "呜呜呜明天就又要回学校了 在家天天跟我爸吵架 在学校天天被老师针对还要面对那些贱狗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2123018001490522284",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 170,
+          "like_count": 13880,
+          "listed_count": 0,
+          "media_count": 407,
+          "tweet_count": 4761
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T04:04:29.000Z",
+        "description": "遊戲：pjsk phigros Blue Archive vrchat galgame\n愛好：數碼、攝影、化學、山地車，超級喜歡可愛的東西喵～\n无性别  INFP 友跨 互fo 生產日期：2012 年 3 月 7 日 不割不o\n同好交友 QQ：167373320",
+        "id": "2098985919605035008",
+        "is_identity_verified": false,
+        "location": "阿拜多斯",
+        "most_recent_tweet_id": "2123017229285597397",
+        "name": "小雨yu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098985919605035008/1794725143",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121857142173118465/y_vdi_Fc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 300,
+          "like_count": 896,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 369
+        },
+        "url": "",
+        "username": "xiaoyuyu307fjy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

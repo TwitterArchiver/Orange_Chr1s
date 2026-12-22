@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545782617240653825",
+    "conversation_id": "2116841720453517318",
+    "created_at": "2026-11-01T11:13:14.000Z",
+    "display_text_range": [
+      14,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T12:13:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116851052469440946"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2034972955294539781",
+          "start": 0,
+          "username": "FliexLanPACZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116851052469440946",
+    "in_reply_to_user_id": "2034972955294539781",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116841720453517318",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FliexLanPACZ www我花了80抽才出"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2116841707534958592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCIUUdaQAAzpmZ.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545782617240653825",
+        "conversation_id": "2116841720453517318",
+        "created_at": "2026-11-01T11:13:14.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:13:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116851052469440946"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2034972955294539781",
+              "start": 0,
+              "username": "FliexLanPACZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116851052469440946",
+        "in_reply_to_user_id": "2034972955294539781",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116841720453517318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FliexLanPACZ www我花了80抽才出"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116841707534958592"
+          ]
+        },
+        "author_id": "2034972955294539781",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116841720453517318",
+        "created_at": "2026-11-01T10:36:09.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:36:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116841720453517318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c0yiR9yGS5",
+              "end": 30,
+              "expanded_url": "https://x.com/FliexLanPACZ/status/2116841720453517318/photo/1",
+              "media_key": "3_2116841707534958592",
+              "start": 7,
+              "url": "https://t.co/c0yiR9yGS5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116841720453517318",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116841707534958592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "猫儿这个NB https://t.co/c0yiR9yGS5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2116851052469440946",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 165,
+          "like_count": 12843,
+          "listed_count": 0,
+          "media_count": 397,
+          "tweet_count": 4496
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-20T12:39:05.000Z",
+        "description": "「さに（咲仁）· そらじ らんう（soraji ran’u）」异瞳（右眼白色，左眼红色）喜欢打游戏梦想是当鼓手失忆症双向情感障碍中度抑郁，PTSD无性别主义者，友人@qianye_zhenyu小号@paczfliexlan\n「咲仁溯是我的多意识体喵，一辈子要在一起喵」\n\n豪猫大人！rua！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 82,
+                "username": "qianye_zhenyu"
+              },
+              {
+                "end": 111,
+                "start": 98,
+                "username": "paczfliexlan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fliexlanpacz1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fliexlanpacz1",
+                "start": 0,
+                "url": "https://t.co/W8j3YsHtZQ"
+              }
+            ]
+          }
+        },
+        "id": "2034972955294539781",
+        "is_identity_verified": false,
+        "location": "Kanagawa-ken, Japan",
+        "most_recent_tweet_id": "2116844726951592427",
+        "name": "空二澜雨FliexRunVso-Lan🌈📎",
+        "pinned_tweet_id": "2114303678639173755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034972955294539781/1784736284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053506570215202816/-j8XON6J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 322,
+          "like_count": 1445,
+          "listed_count": 0,
+          "media_count": 173,
+          "tweet_count": 1569
+        },
+        "url": "https://t.co/W8j3YsHtZQ",
+        "username": "FliexLanPACZ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

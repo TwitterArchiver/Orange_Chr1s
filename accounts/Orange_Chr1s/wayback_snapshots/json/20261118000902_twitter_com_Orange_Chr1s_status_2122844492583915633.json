@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545782617240653825",
+    "conversation_id": "2122653544541278694",
+    "created_at": "2026-11-18T00:09:02.000Z",
+    "display_text_range": [
+      7,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T01:09:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122844492583915633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2067799247349792768",
+          "start": 0,
+          "username": "q1lwm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122844492583915633",
+    "in_reply_to_user_id": "2067799247349792768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122653544541278694",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@q1lwm 淘宝10几块可以买\n是礼物送的\n不是假入库\n可以看看喵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545782617240653825",
+        "conversation_id": "2122653544541278694",
+        "created_at": "2026-11-18T00:09:02.000Z",
+        "display_text_range": [
+          7,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T01:09:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122844492583915633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2067799247349792768",
+              "start": 0,
+              "username": "q1lwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122844492583915633",
+        "in_reply_to_user_id": "2067799247349792768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122653544541278694",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@q1lwm 淘宝10几块可以买\n是礼物送的\n不是假入库\n可以看看喵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2067799247349792768",
+        "conversation_id": "2122653544541278694",
+        "created_at": "2026-11-17T11:30:16.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122653544541278694"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122653544541278694",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 181,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "冬促泰拉瑞亚打折我直接买😠"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T14:51:23.000Z",
+        "description": "Eng beginner || @TheMidnightLA\n\n🍔麦门永存🍔‖ 🍟薯条脑袋🍟 ‖ 不听歌就会死掉 7*24听着歌 ‖ Cantonese 广东 || 06 ‖ 重度抑郁 OD ‖ 休过两年学 ‖ 友跨顺南🍥|| 不键政\n\n对我很好的人 @fan_rbq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 16,
+                "username": "TheMidnightLA"
+              },
+              {
+                "end": 134,
+                "start": 126,
+                "username": "fan_rbq"
+              }
+            ]
+          }
+        },
+        "id": "1545782617240653825",
+        "is_identity_verified": false,
+        "location": "任何地方",
+        "most_recent_tweet_id": "2122844492583915633",
+        "name": "MysticOrange🌆",
+        "pinned_tweet_id": "2058266210274541676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545782617240653825/1786141615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054512075079315458/0_zVXT1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 169,
+          "like_count": 13832,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 4740
+        },
+        "url": "",
+        "username": "Orange_Chr1s",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-19T02:39:48.000Z",
+        "description": "肥朝第一唐🍬人｜消肿🕰️博主｜love❤️（哈基米🐱 耍起  😋 ） ｜查成分互fo（正常的都会回fo）｜不🚫（🚬 🍺 欧弟 🔪🩸 见证 💊 ）｜不约 不谈 不下海 不聊骚\n偶尔发一些认同的观点/有趣的日常/软se qing内容，对我发的帖子感到厌恶/反感的请屏蔽/拉黑我\n分身：@ftgwc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 146,
+                "start": 140,
+                "username": "ftgwc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/chucaoji",
+                "end": 23,
+                "expanded_url": "https://ngl.link/chucaoji",
+                "start": 0,
+                "url": "https://t.co/G5Df3Tr4t3"
+              }
+            ]
+          }
+        },
+        "id": "2067799247349792768",
+        "is_identity_verified": false,
+        "location": "11.4km",
+        "most_recent_tweet_id": "2122819127685636137",
+        "name": "quan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067799247349792768/1792769844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113656036767027200/k_pTGOHw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 1470,
+          "like_count": 1339,
+          "listed_count": 2,
+          "media_count": 149,
+          "tweet_count": 1731
+        },
+        "url": "https://t.co/G5Df3Tr4t3",
+        "username": "q1lwm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
